@@ -40,11 +40,3 @@
 <p align="left">
   <img src="https://skillicons.dev/icons?i=react,nextjs,vue,ts,js,nodejs,express,php,laravel,mysql,postgres,redis,go,rust,aws,gcp,firebase,docker,git,github,linux,tailwind,html,css" />
 </p>
-
----
-
-### 📊 GitHub Stats
-<p>
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs?username=nikolasmosca&show_icons=true&layout=compact" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=nikolasmosca&show_icons=true" />
-</p>
