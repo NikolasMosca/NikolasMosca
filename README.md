@@ -56,11 +56,11 @@ I also documented the build process in a YouTube mini-series: **[watch it here](
 
 ## Advent of Code
 
-Every December, Advent of Code brings a new daily programming puzzle — I use it to sharpen algorithmic thinking and push my Rust skills on real problems instead of tutorials.
+Every December, Advent of Code brings a new daily programming puzzle. I use it to sharpen algorithmic thinking, and I solve every puzzle test-first: each solution is built with TDD and covered by unit tests, not just written to pass the sample input.
 
-- **Advent of Code 2022** — Solved in Rust.
-- **Advent of Code 2024** — Full series completed in Rust · Recap on YouTube: **[watch the playlist](https://www.youtube.com/playlist?list=PLuYmc2Ez-A6fil0fn5mw9YgMQFy4uvoNT)**
-- **Advent of Code 2025** — In progress, also in Rust
+- **Advent of Code 2022** — Node.js, JavaScript. Built with TDD and unit tests.
+- **Advent of Code 2024** — Node.js, JavaScript. Full series completed, built with TDD and unit tests. · Recap on YouTube: **[watch the playlist](https://www.youtube.com/playlist?list=PLuYmc2Ez-A6fil0fn5mw9YgMQFy4uvoNT)**
+- **Advent of Code 2025** — Node.js, TypeScript. In progress, built with TDD and unit tests.
 
 ---
 
