@@ -61,6 +61,7 @@ Every December, Advent of Code brings a new daily programming puzzle. I use it t
 - **Advent of Code 2022** — Node.js, JavaScript. Built with TDD and unit tests.
 - **Advent of Code 2024** — Node.js, JavaScript. Full series completed, built with TDD and unit tests. · Recap on YouTube: **[watch the playlist](https://www.youtube.com/playlist?list=PLuYmc2Ez-A6fil0fn5mw9YgMQFy4uvoNT)**
 - **Advent of Code 2025** — Node.js, TypeScript. In progress, built with TDD and unit tests.
+- **[Advent of Code 2026](https://github.com/NikolasMosca/advent-of-code-2026)** — Rust. In progress, built with TDD and unit tests. All the solution logic is mine; Claude Code only supports me by writing the test cases from the puzzle examples.
 
 ---
 
